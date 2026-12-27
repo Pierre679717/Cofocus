@@ -1,6 +1,6 @@
 # CoFocus ☕
 
-> 🚧 **En construction** — le projet Angular n'est pas encore généré. Ce dépôt avance semaine par semaine.
+> 🚧 **En construction** — squelette Angular 22 en place, les fondations arrivent. Ce dépôt avance semaine par semaine.
 
 Site vitrine et de réservation pour un café-coworking toulousain.
 Pièce Angular de mon portfolio : plan de salle interactif, réservation de places, formulaires accessibles.
