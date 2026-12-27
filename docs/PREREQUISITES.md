@@ -8,7 +8,7 @@ mais ce sont celles-ci qui sont testées.
 | Node.js | 24.22.2 (LTS) | `node -v` |
 | npm | 11.19.1 | `npm -v` |
 | Angular CLI | 22.2.5 | `ng version` |
-| Git | — | `git --version` |
+| Git | 2.43.0 | `git --version` |
 
 ## Environnement de développement
 
@@ -21,5 +21,5 @@ mais ce sont celles-ci qui sont testées.
 
 ## Vérifier son installation
 
-Lancer les trois commandes du tableau : les numéros doivent correspondre
+Lancer les quatre commandes du tableau : les numéros doivent correspondre
 (au moins le premier chiffre, la version majeure).
